@@ -1,6 +1,7 @@
 Welcome to the practice-nest.js wiki!
 
-プロジェクト期間 8week<br>作業時間 10h/week
+プロジェクト期間 8week  
+作業時間 10h/week
 
 EV:16h  
 BE:40h  
